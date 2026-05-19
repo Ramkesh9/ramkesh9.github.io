@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Privacy Policy — DMV Practice Test Pro</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+:root {
+  --blue:     #0D47A1;
+  --blue-mid: #1565C0;
+  --blue-lt:  #E8F0FE;
+  --gold:     #FFC107;
+  --gold-lt:  #FFF8E1;
+  --text:     #1A1A2E;
+  --muted:    #5C6780;
+  --border:   #E2E8F5;
+  --bg:       #F7F9FC;
+  --white:    #FFFFFF;
+  --radius:   12px;
+}
+  
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    font-size: 16px;
+  }
+
+  /* ── HEADER ── */
+  header {
+    background: var(--blue);
+    padding: 48px 24px 56px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 70% 50%, #1976D2 0%, transparent 60%),
+                radial-gradient(ellipse at 20% 80%, #0A2F6B 0%, transparent 50%);
+  }
+  .shield {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  .shield svg { filter: drop-shadow(0 4px 16px rgba(0,0,0,0.3)); }
+  header h1 {
+    position: relative;
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(26px, 5vw, 38px);
+    color: var(--white);
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+  }
+  header p {
+    position: relative;
+    color: rgba(255,255,255,0.72);
+    font-size: 14px;
+    font-weight: 300;
+  }
+  .badge {
+    position: relative;
+    display: inline-block;
+    margin-top: 18px;
+    background: var(--gold);
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 14px;
+    border-radius: 20px;
+    letter-spacing: 0.4px;
+  }
+
+  /* ── LAYOUT ── */
+  main {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+  }
+
+  /* ── QUICK SUMMARY BOX ── */
+  .summary {
+    background: var(--blue-lt);
+    border: 1.5px solid #C5D8F8;
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    margin-bottom: 40px;
+  }
+  .summary h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 18px;
+    color: var(--blue);
+    margin-bottom: 12px;
+  }
+  .summary ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .summary ul li {
+    display: flex;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--blue-mid);
+  }
+  .summary ul li::before {
+    content: '✓';
+    font-weight: 700;
+    color: #2E7D32;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  /* ── SECTIONS ── */
+  .section {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px 32px;
+    margin-bottom: 16px;
+    transition: box-shadow 0.2s;
+  }
+  .section:hover { box-shadow: 0 4px 20px rgba(13,71,161,0.07); }
+
+  .section-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    background: var(--blue);
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 50%;
+    margin-right: 10px;
+    flex-shrink: 0;
+  }
+  .section h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 20px;
+    color: var(--blue);
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+  .section p {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
+  .section p:last-child { margin-bottom: 0; }
+  .section ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 12px 0;
+  }
+  .section ul li {
+    display: flex;
+    gap: 10px;
+    font-size: 15px;
+    color: var(--muted);
+  }
+  .section ul li::before {
+    content: '•';
+    color: var(--gold);
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .section strong { color: var(--text); font-weight: 600; }
+
+  /* ── HIGHLIGHT PILL ── */
+  .pill {
+    display: inline-block;
+    background: var(--gold-lt);
+    border: 1px solid #FFE082;
+    border-radius: 6px;
+    padding: 3px 10px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #795500;
+    margin: 2px 2px 8px 0;
+  }
+
+  /* ── CONTACT CARD ── */
+  .contact-card {
+    background: linear-gradient(135deg, var(--blue) 0%, #1976D2 100%);
+    border-radius: var(--radius);
+    padding: 28px 32px;
+    margin-top: 32px;
+    color: var(--white);
+  }
+  .contact-card h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+  .contact-card p { color: rgba(255,255,255,0.8); font-size: 15px; margin-bottom: 6px; }
+  .contact-card a { color: var(--gold); text-decoration: none; font-weight: 500; }
+
+  /* ── FOOTER ── */
+  footer {
+    text-align: center;
+    padding: 32px 20px;
+    font-size: 13px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+  }
+  footer strong { color: var(--blue); }
+
+  /* ── UPDATED DATE STRIP ── */
+  .date-strip {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #F0F4FF;
+    border-left: 4px solid var(--blue);
+    padding: 10px 16px;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 32px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .date-strip strong { color: var(--blue); }
+
+  @media (max-width: 600px) {
+    .section { padding: 20px 18px; }
+    header { padding: 36px 16px 44px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+ <div class="shield">
+    <!-- Your actual app logo — scaled down for header display -->
+    <svg width="90" height="90" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="bg" x1="15%" y1="0%" x2="85%" y2="100%">
+          <stop offset="0%"   stop-color="#2196F3"/>
+          <stop offset="50%"  stop-color="#0D47A1"/>
+          <stop offset="100%" stop-color="#041C44"/>
+        </linearGradient>
+        <radialGradient id="warmHalo" cx="50%" cy="50%" r="45%">
+          <stop offset="0%"   stop-color="#FFB300" stop-opacity="0.55"/>
+          <stop offset="55%"  stop-color="#FF6F00" stop-opacity="0.15"/>
+          <stop offset="100%" stop-color="#FF6F00" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="vignette" cx="50%" cy="50%" r="70%">
+          <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+          <stop offset="100%" stop-color="#000000" stop-opacity="0.25"/>
+        </radialGradient>
+        <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%"   stop-color="#FFFFFF"/>
+          <stop offset="100%" stop-color="#ECEFF1"/>
+        </linearGradient>
+        <linearGradient id="amber" x1="50%" y1="0%" x2="50%" y2="100%">
+          <stop offset="0%"   stop-color="#FFD54F"/>
+          <stop offset="100%" stop-color="#FF8F00"/>
+        </linearGradient>
+      </defs>
+      <rect width="1024" height="1024" fill="url(#bg)"/>
+      <circle cx="512" cy="510" r="440" fill="url(#warmHalo)"/>
+      <rect width="1024" height="1024" fill="url(#vignette)"/>
+      <rect x="247" y="353" width="540" height="350" rx="32" fill="#000000" fill-opacity="0.30"/>
+      <rect x="244" y="346" width="540" height="350" rx="32" fill="#000000" fill-opacity="0.18"/>
+      <rect x="242" y="337" width="540" height="350" rx="32" fill="url(#card)"/>
+      <path d="M 242 369 Q 242 337 274 337 L 750 337 Q 782 337 782 369 L 782 410 L 242 410 Z" fill="#0D47A1"/>
+      <rect x="282" y="440" width="120" height="155" rx="10" fill="#CFD8DC"/>
+      <circle cx="342" cy="490" r="22" fill="#90A4AE"/>
+      <path d="M 296 580 Q 342 538 388 580 L 388 595 L 296 595 Z" fill="#90A4AE"/>
+      <rect x="425" y="445" width="280" height="16" rx="8" fill="#0D47A1" opacity="0.85"/>
+      <rect x="425" y="485" width="200" height="13" rx="6" fill="#90A4AE"/>
+      <rect x="425" y="520" width="245" height="13" rx="6" fill="#90A4AE"/>
+      <rect x="425" y="555" width="180" height="13" rx="6" fill="#90A4AE"/>
+      <rect x="282" y="618" width="345" height="11" rx="5" fill="#0D47A1" opacity="0.35"/>
+      <rect x="282" y="640" width="250" height="11" rx="5" fill="#0D47A1" opacity="0.35"/>
+      <circle cx="743" cy="648" r="78" fill="#000000" fill-opacity="0.30"/>
+      <circle cx="740" cy="640" r="78" fill="url(#amber)" stroke="#FFFFFF" stroke-width="10"/>
+      <path d="M 700 640 L 728 670 L 780 605" stroke="#FFFFFF" stroke-width="20" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <h1>Privacy Policy</h1>
+  <p>DMV Practice Test Pro · Codayo Apps</p>
+  <!-- <span class="badge">Google Play Compliant</span> -->
+</header>
+
+<main>
+
+  <!-- DATE STRIP -->
+  <div class="date-strip">
+    <strong>Last updated:</strong> May 19, 2026 &nbsp;·&nbsp; Effective immediately upon app installation
+  </div>
+
+  <!-- QUICK SUMMARY -->
+  <div class="summary">
+    <h2>Quick Summary — Plain English</h2>
+    <ul>
+      <li>We do not sell your personal data to anyone, ever</li>
+      <li>We do not require account creation or login</li>
+      <li>All your quiz progress and test results stay on your device</li>
+      <li>No ads, no analytics, no third-party SDKs in this version</li>   
+      <li>Only one permission required — INTERNET</li>                     
+      <li>You can delete all your data by uninstalling the app</li>
+      <li>This app is safe for users aged 13 and above</li>
+    </ul>
+  </div>
+
+  <!-- SECTION 1 -->
+  <div class="section">
+    <h2><span class="section-num">1</span>Who We Are</h2>
+    <p>
+      DMV Practice Test Pro is developed and maintained by <strong>Codayo Apps</strong>,
+      an independent app studio. This Privacy Policy explains how we handle information
+      when you use our Android application ("the App").
+    </p>
+    <p>
+      By installing or using the App, you agree to the terms described in this policy.
+      If you do not agree, please uninstall the App.
+    </p>
+  </div>
+
+  <!-- SECTION 2 -->
+  <div class="section">
+    <h2><span class="section-num">2</span>Information We Collect</h2>
+    <p>We collect the minimum data necessary to operate the App.</p>
+
+    <strong style="display:block;margin-bottom:8px;font-size:15px">
+      Data stored locally on your device only:
+    </strong>
+    <ul>
+      <li>Your selected US state for DMV test questions</li>
+      <li>Test results, scores, and accuracy statistics</li>
+      <li>Study streak count and last activity date</li>
+      <li>Bookmarked questions</li>
+      <li>App preferences (theme, notifications)</li>
+      <!-- <li>In-app purchase status (Pro upgrade)</li> -->
+    </ul>
+
+    <p style="margin-top:16px">
+      <strong>None of the above is transmitted to our servers.</strong>
+      It lives entirely on your device using local SQLite storage and
+      SharedPreferences. We have no server that receives or stores this data.
+    </p>
+
+    <!-- <strong style="display:block;margin:16px 0 8px;font-size:15px">
+      Data collected automatically by third-party services:
+    </strong>
+    <ul>
+      <li>Google AdMob may collect device advertising ID, IP address, and interaction data for ad targeting</li>
+      <li>Google Play In-App Purchase processes payment data — we never see your payment details</li>
+    </ul> -->
+     
+    <!-- Third-party data block removed — no ad networks or IAP currently integrated -->
+    <p style="margin-top:16px">
+      <strong>No third-party SDKs are currently integrated</strong> in this
+      version of the App. No data is collected automatically by any external service.
+    </p>
+  </div>
+
+  <!-- SECTION 3 -->
+  <div class="section">
+    <h2><span class="section-num">3</span>How We Use Information</h2>
+    <p>The locally stored data is used exclusively to:</p>
+    <ul>
+      <li>Show you your own progress, streaks, and test history</li>
+      <li>Remember your state selection and app preferences</li>
+      <li>Restore your Pro unlock status after reinstalling</li>
+      <li>Deliver the Daily Challenge feature</li>
+    </ul>
+    <p>We do not use your data for marketing, profiling, or any purpose beyond operating the App.</p>
+  </div>
+
+  <!-- SECTION 4 -->
+  <!-- <div class="section">
+    <h2><span class="section-num">4</span>Advertising (Google AdMob)</h2>
+    <p>
+      The free version of this App displays advertisements served by
+      <strong>Google AdMob</strong>. Google may use cookies, device identifiers,
+      and usage data to serve personalized ads based on your interests.
+    </p>
+    <p>Ads are shown:</p>
+    <ul>
+      <li>Banner ads on the Home and Category screens</li>
+      <li>Interstitial ads after completing a practice test (maximum once per session)</li>
+      <li>Optional rewarded video ads to unlock answer explanations</li>
+    </ul>
+
+    <span class="pill">Pro users see zero ads</span>
+    <span class="pill">Rewarded ads are always optional</span>
+
+    <p>
+      To learn how Google collects and uses data for advertising, visit:
+      <strong>policies.google.com/privacy</strong>
+    </p>
+    <p>
+      To opt out of personalized advertising, visit:
+      <strong>adssettings.google.com</strong>
+    </p>
+  </div>-->
+
+  <!-- SECTION 5 -->
+  <!--<div class="section">
+    <h2><span class="section-num">5</span>In-App Purchases</h2>
+    <p>
+      The App offers optional in-app purchases processed entirely by
+      <strong>Google Play Billing</strong>. We offer:
+    </p>
+    <ul>
+      <li>Monthly Pro subscription ($0.99/month) — removes all ads, unlocks full explanations</li>
+      <li>Lifetime Pro unlock ($4.99 one-time) — permanent access to all Pro features</li>
+      <li>Hard Mode question pack ($0.99 one-time) — advanced questions only</li>
+    </ul>
+    <p>
+      <strong>We never see, store, or process your payment details.</strong>
+      All billing is handled by Google Play. Refund requests must be directed to Google Play support.
+    </p>
+  </div> -->
+
+  <!-- SECTION 6 -->
+  <div class="section">
+    <h2><span class="section-num">4</span>Data Sharing &amp; Third Parties</h2>
+
+        <!-- COMMENT THIS -> WHEN YOU WILL USE BOTH ADMOB AND IN APP PURCHASE -->
+    <p>We do not sell, trade, or rent your data to any third party. Period.</p>
+    <p>
+      This App currently has <strong>no third-party SDKs, ad networks,
+      or analytics tools integrated.</strong> Your data stays entirely
+      on your device and is never transmitted anywhere.
+    </p>
+
+    <!-- UNCOMMENT IT ->  WHEN YOU WILL USE BOTH ADMOB AND IN APP PURCHASE -->
+
+    <!--
+    <p>We do not sell, trade, or rent your data to any third party. Period.</p>
+    <p>The only third parties involved are:</p>
+    <ul>
+      <li><strong>Google AdMob</strong> — ad serving (free users only)</li>
+      <li><strong>Google Play Billing</strong> — purchase processing</li>
+    </ul>
+    <p>
+      Both operate under Google's privacy policy at
+      <strong>policies.google.com/privacy</strong>.
+      We have no control over data collected directly by Google.
+    </p> -->
+
+
+  </div>
+
+  <!-- SECTION 7 -->
+  <div class="section">
+    <h2><span class="section-num">5</span>Children's Privacy</h2>
+    <p>
+      This App is intended for users aged <strong>13 and above</strong>
+      (or the minimum age required in your country).
+      The App's primary audience includes teenagers preparing for learner's permit tests.
+    </p>
+    <p>
+      We do not knowingly collect personal information from children under 13.
+      The App does not require account creation, login, or any personal
+      information to function.
+    </p>
+    <p>
+      If you believe a child under 13 has provided personal information through
+      this App, please contact us immediately at the address below and we will
+      take appropriate action.
+    </p>
+  </div>
+
+  <!-- SECTION 8 -->
+  <div class="section">
+    <h2><span class="section-num">6</span>Data Security</h2>
+    <p>
+      Since all user data is stored locally on your device and never transmitted
+      to our servers, the security of your data is protected by your device's
+      own security features (screen lock, encryption, etc.).
+    </p>
+    <p>
+      We recommend keeping your device updated with the latest Android security patches.
+      Codayo Apps is not liable for data loss resulting from device damage,
+      theft, or unauthorized access to your device.
+    </p>
+  </div>
+
+  <!-- SECTION 9 -->
+  <div class="section">
+    <h2><span class="section-num">7</span>Your Rights &amp; Data Deletion</h2>
+    <p>Because your data never leaves your device, you are always in full control:</p>
+    <ul>
+      <li><strong>View your data:</strong> All data is visible inside the App (Progress screen, Settings)</li>
+      <li><strong>Delete your data:</strong> Clear app data via Android Settings → Apps → DMV Practice Test Pro → Clear Data</li>
+      <li><strong>Delete all data permanently:</strong> Uninstall the App — all local data is removed immediately</li>
+      <li><strong>Opt out of personalized ads:</strong> Visit adssettings.google.com or enable "Opt out of Ads Personalization" in Android Settings → Google → Ads</li>
+    </ul>
+    <p>
+      For users in the European Union (GDPR) or California (CCPA),
+      the above deletion rights apply. Since we hold no data on our servers,
+      there is no additional data to request or erase beyond what is on your device.
+    </p>
+  </div>
+
+  <!-- SECTION 10 -->
+  <div class="section">
+    <h2><span class="section-num">8</span>App Permissions</h2>
+
+    <!-- You can uncomment it later -->
+    <!-- <p>This App requests only the permissions required for core functionality:</p>
+    <ul>
+      <li><strong>INTERNET</strong> — required to load advertisements (AdMob) and process purchases (Google Play)</li>
+      <li><strong>ACCESS_NETWORK_STATE</strong> — checks connectivity before loading ads</li>
+      <li><strong>RECEIVE_BOOT_COMPLETED</strong> — reschedules daily study reminders after device restart</li>
+      <li><strong>POST_NOTIFICATIONS</strong> (Android 13+) — sends optional daily study reminder notifications</li>
+    </ul>
+    <p>
+      No location, camera, microphone, contacts, or storage permissions are requested or required.
+    </p> -->
+
+     <p>This App requests only one permission:</p>
+    <ul>
+      <li><strong>INTERNET</strong> — required for future updates and connectivity checks</li>  <!-- ← only 1 permission kept -->
+    </ul>
+    <p>
+      No location, camera, microphone, contacts, storage, notifications,
+      or any other permissions are requested or required.
+      This is one of the lowest permission footprints of any app in this category.
+    </p>
+
+  </div>
+
+  <!-- SECTION 11 -->
+  <div class="section">
+    <h2><span class="section-num">9</span>Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. When we do, we will update
+      the "Last updated" date at the top of this page. For significant changes, we
+      will notify users via an in-app notice.
+    </p>
+    <p>
+      Continued use of the App after changes are posted constitutes your acceptance
+      of the updated policy. We encourage you to review this page periodically.
+    </p>
+  </div>
+
+  <!-- SECTION 12 -->
+  <div class="section">
+    <h2><span class="section-num">10</span>Disclaimer</h2>
+    <p>
+      DMV Practice Test Pro is an <strong>independent study app</strong> and is
+      not affiliated with, endorsed by, or connected to any government agency,
+      state DMV office, or official licensing authority.
+    </p>
+    <p>
+      Questions are based on publicly available state driver handbooks for
+      educational purposes only. Always refer to your official state DMV handbook
+      for the most current and legally authoritative information.
+    </p>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="contact-card">
+    <h2>Contact Us</h2>
+    <p>Questions about this Privacy Policy? We respond within 48 hours.</p>
+    <p><strong>Developer:</strong> Codayo Apps</p>
+    <p><strong>Email:</strong> <a href="mailto:codayoapps@gmail.com">codayoapps@gmail.com</a></p>
+    <p><strong>Website:</strong> <a href="https://codayo.com">codayo.com</a></p>
+    <p style="margin-top:14px;font-size:13px;color:rgba(255,255,255,0.6)">
+      This policy was last reviewed for compliance with Google Play Developer
+      Policy, GDPR (EU), and CCPA (California) requirements.
+    </p>
+  </div>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 <strong>Codayo Apps</strong> · DMV Practice Test Pro · All rights reserved</p>
+  <p style="margin-top:6px">Not affiliated with any government DMV agency</p>
+</footer>
+
+</body>
+</html>
+
